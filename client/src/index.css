@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #0f172a;
+  background-color: #f6f4ef;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: radial-gradient(circle at 20% 20%, #e9f6ff, #f6f4ef 28%),
+    radial-gradient(circle at 80% 0%, #fef2e5, transparent 30%),
+    #f6f4ef;
+}
+
+.card-glow {
+  @apply shadow-floating bg-white/90 backdrop-blur-md border border-mist/50;
+}
+
+.pill {
+  @apply inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs font-semibold bg-mist text-ink;
+}
+
+.gradient-hero {
+  background: linear-gradient(135deg, #f9fafb 0%, #e9f6ff 40%, #fdf4ed 100%);
+}
