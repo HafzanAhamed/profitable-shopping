@@ -137,3 +137,10 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Generic build output
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
